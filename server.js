@@ -21,6 +21,7 @@ app.use(
   cors({
     origin: [
       "https://agrisense-17f.vercel.app", // ✅ Your actual Vercel domain
+      "https://kisanmitra-rose.vercel.app",
       "https://agrisense-frontend.vercel.app",
       "http://localhost:3000",
     ],
